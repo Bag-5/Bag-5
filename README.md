@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Hi, I'm Fred Bagini
 
-<!--
-**Bag-5/Bag-5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity Enthusiast || passionate about building secure, intelligent systems.
 
-Here are some ideas to get you started:
+🔐 Cybersecurity • 🤖 Artificial Intelligence • 🌐 Full-Stack Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently building projects focused on:
+
+* AI-powered cybersecurity tools
+* Digital forensics & investigations
+* Threat intelligence and automation
+* Linux security
+* Web application security
+
+When I'm not studying or coding, I'm usually researching emerging technologies, experimenting with new ideas, or helping others solve technical problems.
+
+> *"Learn. Build. Secure. Repeat."*
