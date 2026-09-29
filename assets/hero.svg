@@ -1,198 +1,201 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Fred Bagini - Cybersecurity, Artificial Intelligence, Full-Stack Development">
   <defs>
     <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#05070d"/>
-      <stop offset="55%" stop-color="#070b18"/>
-      <stop offset="100%" stop-color="#0a0616"/>
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="55%" stop-color="#070502"/>
+      <stop offset="100%" stop-color="#120d04"/>
     </linearGradient>
 
-    <linearGradient id="gridGrad" x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.85"/>
-      <stop offset="45%" stop-color="#6366f1" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.12"/>
+    <linearGradient id="gridGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b4d12" stop-opacity="0.18"/>
+      <stop offset="40%" stop-color="#c99b2e" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f6d365" stop-opacity="1"/>
     </linearGradient>
 
     <linearGradient id="neonGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="50%" stop-color="#818cf8"/>
-      <stop offset="100%" stop-color="#a855f7"/>
+      <stop offset="0%" stop-color="#8a6914"/>
+      <stop offset="35%" stop-color="#e3b23c"/>
+      <stop offset="60%" stop-color="#f6d365"/>
+      <stop offset="100%" stop-color="#a8791c"/>
     </linearGradient>
 
     <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
-      <stop offset="45%" stop-color="#22d3ee" stop-opacity="0.5"/>
-      <stop offset="55%" stop-color="#a855f7" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#f6d365" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#f6d365" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#e3b23c" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#e3b23c" stop-opacity="0"/>
     </linearGradient>
 
     <radialGradient id="coreGlow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.95"/>
-      <stop offset="40%" stop-color="#22d3ee" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#fff3c4" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#e3b23c" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#b8860b" stop-opacity="0"/>
     </radialGradient>
 
     <radialGradient id="horizonGlow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#d4a72c" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#d4a72c" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="vignette" cx="0.5" cy="0.5" r="0.75">
-      <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0.72"/>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.72">
+      <stop offset="60%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.40"/>
     </radialGradient>
 
     <pattern id="coordGrid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0 L0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.5" stroke-opacity="0.35"/>
+      <path d="M40 0 L0 0 0 40" fill="none" stroke="#2a2410" stroke-width="0.5" stroke-opacity="0.4"/>
     </pattern>
 
     <g id="hexNode">
-      <circle r="4.5" fill="#22d3ee"/>
-      <circle r="9" fill="none" stroke="#22d3ee" stroke-width="1" stroke-opacity="0.55"/>
+      <circle r="4.5" fill="#f2d67a"/>
+      <circle r="9" fill="none" stroke="#e3b23c" stroke-width="1" stroke-opacity="0.6"/>
     </g>
   </defs>
 
   <rect width="1200" height="300" fill="url(#skyGrad)"/>
   <rect width="1200" height="300" fill="url(#coordGrid)"/>
 
-  <g stroke="url(#neonGrad)" stroke-width="1.5" fill="none" stroke-opacity="0.75">
+  <g stroke="url(#neonGrad)" stroke-width="1.5" fill="none" stroke-opacity="0.8">
     <path d="M20 46 L20 20 L46 20">
-      <animate attributeName="stroke-opacity" values="0.75;0.28;0.75" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.8;0.25;0.8" dur="4s" repeatCount="indefinite"/>
     </path>
     <path d="M1154 20 L1180 20 L1180 46">
-      <animate attributeName="stroke-opacity" values="0.28;0.75;0.28" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.25;0.8;0.25" dur="4s" repeatCount="indefinite"/>
     </path>
     <path d="M1180 254 L1180 280 L1154 280">
-      <animate attributeName="stroke-opacity" values="0.75;0.28;0.75" dur="4s" begin="2s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.8;0.25;0.8" dur="4s" begin="2s" repeatCount="indefinite"/>
     </path>
     <path d="M46 280 L20 280 L20 254">
-      <animate attributeName="stroke-opacity" values="0.28;0.75;0.28" dur="4s" begin="2s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.25;0.8;0.25" dur="4s" begin="2s" repeatCount="indefinite"/>
     </path>
   </g>
 
   <g stroke="url(#gridGrad)" stroke-width="1" fill="none">
-    <line x1="600" y1="180" x2="240" y2="300"/>
-    <line x1="600" y1="180" x2="330" y2="300"/>
-    <line x1="600" y1="180" x2="405" y2="300"/>
-    <line x1="600" y1="180" x2="465" y2="300"/>
-    <line x1="600" y1="180" x2="510" y2="300"/>
-    <line x1="600" y1="180" x2="546" y2="300"/>
-    <line x1="600" y1="180" x2="654" y2="300"/>
-    <line x1="600" y1="180" x2="690" y2="300"/>
-    <line x1="600" y1="180" x2="735" y2="300"/>
-    <line x1="600" y1="180" x2="795" y2="300"/>
-    <line x1="600" y1="180" x2="870" y2="300"/>
-    <line x1="600" y1="180" x2="960" y2="300"/>
+    <line x1="600" y1="158" x2="120" y2="300"/>
+    <line x1="600" y1="158" x2="250" y2="300"/>
+    <line x1="600" y1="158" x2="350" y2="300"/>
+    <line x1="600" y1="158" x2="425" y2="300"/>
+    <line x1="600" y1="158" x2="480" y2="300"/>
+    <line x1="600" y1="158" x2="522" y2="300"/>
+    <line x1="600" y1="158" x2="556" y2="300"/>
+    <line x1="600" y1="158" x2="644" y2="300"/>
+    <line x1="600" y1="158" x2="678" y2="300"/>
+    <line x1="600" y1="158" x2="720" y2="300"/>
+    <line x1="600" y1="158" x2="775" y2="300"/>
+    <line x1="600" y1="158" x2="850" y2="300"/>
+    <line x1="600" y1="158" x2="950" y2="300"/>
+    <line x1="600" y1="158" x2="1080" y2="300"/>
   </g>
 
   <g stroke="url(#gridGrad)" stroke-width="1" fill="none">
-    <line x1="120" y1="300" x2="1080" y2="300" stroke-opacity="0.30"/>
-    <line x1="180" y1="281" x2="1020" y2="281" stroke-opacity="0.26"/>
-    <line x1="230" y1="264" x2="970" y2="264" stroke-opacity="0.22"/>
-    <line x1="270" y1="249" x2="930" y2="249" stroke-opacity="0.18"/>
-    <line x1="304" y1="236" x2="896" y2="236" stroke-opacity="0.15"/>
-    <line x1="332" y1="225" x2="868" y2="225" stroke-opacity="0.12"/>
-    <line x1="356" y1="215" x2="844" y2="215" stroke-opacity="0.10"/>
-    <line x1="376" y1="206" x2="824" y2="206" stroke-opacity="0.08"/>
-    <line x1="394" y1="199" x2="806" y2="199" stroke-opacity="0.06"/>
-    <line x1="410" y1="193" x2="790" y2="193" stroke-opacity="0.05"/>
-    <line x1="424" y1="188" x2="776" y2="188" stroke-opacity="0.04"/>
-    <line x1="436" y1="184" x2="764" y2="184" stroke-opacity="0.03"/>
+    <line x1="96" y1="300" x2="1104" y2="300" stroke-opacity="0.9"/>
+    <line x1="150" y1="284" x2="1050" y2="284" stroke-opacity="0.76"/>
+    <line x1="196" y1="270" x2="1004" y2="270" stroke-opacity="0.64"/>
+    <line x1="236" y1="257" x2="964" y2="257" stroke-opacity="0.53"/>
+    <line x1="270" y1="246" x2="930" y2="246" stroke-opacity="0.44"/>
+    <line x1="300" y1="236" x2="900" y2="236" stroke-opacity="0.36"/>
+    <line x1="326" y1="227" x2="874" y2="227" stroke-opacity="0.28"/>
+    <line x1="348" y1="219" x2="852" y2="219" stroke-opacity="0.22"/>
+    <line x1="368" y1="212" x2="832" y2="212" stroke-opacity="0.16"/>
+    <line x1="386" y1="205" x2="814" y2="205" stroke-opacity="0.12"/>
+    <line x1="402" y1="199" x2="798" y2="199" stroke-opacity="0.08"/>
+    <line x1="416" y1="194" x2="784" y2="194" stroke-opacity="0.05"/>
   </g>
 
-  <ellipse cx="600" cy="180" rx="560" ry="60" fill="url(#horizonGlow)"/>
-  <line x1="0" y1="180" x2="1200" y2="180" stroke="url(#neonGrad)" stroke-width="1.5" stroke-opacity="0.9">
-    <animate attributeName="stroke-opacity" values="0.9;0.45;0.9" dur="5s" repeatCount="indefinite"/>
+  <ellipse cx="600" cy="158" rx="620" ry="66" fill="url(#horizonGlow)"/>
+  <line x1="0" y1="158" x2="1200" y2="158" stroke="url(#neonGrad)" stroke-width="1.5" stroke-opacity="0.95">
+    <animate attributeName="stroke-opacity" values="0.95;0.45;0.95" dur="5s" repeatCount="indefinite"/>
   </line>
 
-  <g fill="none" stroke="url(#neonGrad)" transform="translate(600,150)">
-    <ellipse rx="196" ry="66" stroke-width="1" stroke-opacity="0.42" transform="rotate(-14)">
+  <g fill="none" stroke="url(#neonGrad)" transform="translate(600,196)">
+    <ellipse rx="186" ry="60" stroke-width="1.1" stroke-opacity="0.5" transform="rotate(-14)">
       <animateTransform attributeName="transform" type="rotate" additive="sum" from="-14" to="346" dur="26s" repeatCount="indefinite"/>
     </ellipse>
-    <ellipse rx="142" ry="46" stroke-width="1" stroke-opacity="0.34" transform="rotate(22)">
+    <ellipse rx="136" ry="42" stroke-width="1.1" stroke-opacity="0.42" transform="rotate(22)">
       <animateTransform attributeName="transform" type="rotate" additive="sum" from="22" to="-338" dur="19s" repeatCount="indefinite"/>
     </ellipse>
-    <ellipse rx="88" ry="30" stroke-width="1" stroke-opacity="0.28" transform="rotate(-38)">
+    <ellipse rx="86" ry="28" stroke-width="1" stroke-opacity="0.34" transform="rotate(-38)">
       <animateTransform attributeName="transform" type="rotate" additive="sum" from="-38" to="322" dur="13s" repeatCount="indefinite"/>
     </ellipse>
   </g>
 
-  <g transform="translate(600,150)">
+  <g transform="translate(600,196)">
     <g>
       <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
-      <line x1="0" y1="0" x2="196" y2="0" stroke="#22d3ee" stroke-width="0.8" stroke-opacity="0.28"/>
-      <g transform="translate(196,0)"><use href="#hexNode"/></g>
+      <line x1="0" y1="0" x2="186" y2="0" stroke="#e3b23c" stroke-width="0.9" stroke-opacity="0.34"/>
+      <g transform="translate(186,0)"><use href="#hexNode"/></g>
     </g>
     <g>
       <animateTransform attributeName="transform" type="rotate" from="120" to="480" dur="24s" repeatCount="indefinite"/>
-      <line x1="0" y1="0" x2="196" y2="0" stroke="#a855f7" stroke-width="0.8" stroke-opacity="0.24"/>
-      <g transform="translate(196,0)"><use href="#hexNode"/></g>
+      <line x1="0" y1="0" x2="186" y2="0" stroke="#f6d365" stroke-width="0.9" stroke-opacity="0.28"/>
+      <g transform="translate(186,0)"><use href="#hexNode"/></g>
     </g>
     <g>
       <animateTransform attributeName="transform" type="rotate" from="240" to="600" dur="24s" repeatCount="indefinite"/>
-      <line x1="0" y1="0" x2="196" y2="0" stroke="#6366f1" stroke-width="0.8" stroke-opacity="0.24"/>
-      <g transform="translate(196,0)"><use href="#hexNode"/></g>
+      <line x1="0" y1="0" x2="186" y2="0" stroke="#a8791c" stroke-width="0.9" stroke-opacity="0.30"/>
+      <g transform="translate(186,0)"><use href="#hexNode"/></g>
     </g>
     <g>
       <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="16s" repeatCount="indefinite"/>
-      <line x1="0" y1="0" x2="88" y2="0" stroke="#a855f7" stroke-width="0.7" stroke-opacity="0.26"/>
-      <g transform="translate(88,0)"><use href="#hexNode"/></g>
+      <line x1="0" y1="0" x2="86" y2="0" stroke="#d4a72c" stroke-width="0.8" stroke-opacity="0.32"/>
+      <g transform="translate(86,0)"><use href="#hexNode"/></g>
     </g>
     <g>
       <animateTransform attributeName="transform" type="rotate" from="180" to="540" dur="16s" repeatCount="indefinite"/>
-      <line x1="0" y1="0" x2="88" y2="0" stroke="#22d3ee" stroke-width="0.7" stroke-opacity="0.22"/>
-      <g transform="translate(88,0)"><use href="#hexNode"/></g>
+      <line x1="0" y1="0" x2="86" y2="0" stroke="#f6d365" stroke-width="0.8" stroke-opacity="0.28"/>
+      <g transform="translate(86,0)"><use href="#hexNode"/></g>
     </g>
   </g>
 
-  <g transform="translate(600,150)">
-    <circle r="86" fill="url(#coreGlow)">
-      <animate attributeName="r" values="70;92;70" dur="3.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.75;0.4;0.75" dur="3.2s" repeatCount="indefinite"/>
+  <g transform="translate(600,196)">
+    <circle r="88" fill="url(#coreGlow)">
+      <animate attributeName="r" values="72;94;72" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0.45;0.8" dur="3.2s" repeatCount="indefinite"/>
     </circle>
 
-    <g fill="none" stroke="#22d3ee" stroke-width="1.8">
-      <polygon points="0,-58 50,-29 50,29 0,58 -50,29 -50,-29" stroke-opacity="0.9">
+    <g fill="none" stroke="#f6d365" stroke-width="1.8">
+      <polygon points="0,-58 50.2,-29 50.2,29 0,58 -50.2,29 -50.2,-29" stroke-opacity="0.95">
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
       </polygon>
     </g>
 
-    <g fill="none" stroke="#a855f7" stroke-width="1.4">
-      <polygon points="0,-40 34.6,-20 34.6,20 0,40 -34.6,20 -34.6,-20" stroke-opacity="0.75">
+    <g fill="none" stroke="#a8791c" stroke-width="1.5">
+      <polygon points="0,-40 34.6,-20 34.6,20 0,40 -34.6,20 -34.6,-20" stroke-opacity="0.85">
         <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="11s" repeatCount="indefinite"/>
       </polygon>
     </g>
 
-    <g transform="translate(0,-2)" fill="none" stroke="#e0f2fe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.95">
-      <path d="M-15 -13 L0 -19 L15 -13 L15 1 C15 9 8 15 0 19 C-8 15 -15 9 -15 1 Z" fill="#22d3ee" fill-opacity="0.12"/>
-      <path d="M-7 0 L-2 6 L8 -6"/>
+    <g fill="none" stroke="#fff3c4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.97">
+      <path d="M-17 -15 L0 -22 L17 -15 L17 1 C17 10 9 17 0 21 C-9 17 -17 10 -17 1 Z" fill="#e3b23c" fill-opacity="0.14"/>
+      <path d="M-8 0 L-2 7 L9 -7"/>
     </g>
 
-    <circle r="5" fill="#f0f9ff" fill-opacity="0.95">
+    <circle r="5.5" fill="#fff8dc" fill-opacity="0.95">
       <animate attributeName="fill-opacity" values="0.35;1;0.35" dur="3.2s" repeatCount="indefinite"/>
-      <animate attributeName="r" values="4;6;4" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="4.5;6.5;4.5" dur="3.2s" repeatCount="indefinite"/>
     </circle>
   </g>
 
   <g text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif">
-    <text x="600" y="62" font-size="40" font-weight="700" letter-spacing="4" fill="#e2e8f0">
+    <text x="600" y="52" font-size="42" font-weight="700" letter-spacing="6" fill="#f6e7b8">
       FRED BAGINI
-      <animate attributeName="fill-opacity" values="1;0.78;1" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="fill-opacity" values="1;0.72;1" dur="6s" repeatCount="indefinite"/>
     </text>
-    <text x="600" y="90" font-size="14" font-weight="500" letter-spacing="3.5" fill="url(#neonGrad)">
+    <text x="600" y="82" font-size="13" font-weight="500" letter-spacing="3.5" fill="url(#neonGrad)">
       CYBERSECURITY · ARTIFICIAL INTELLIGENCE · FULL-STACK
     </text>
   </g>
 
-  <rect x="-260" y="0" width="260" height="300" fill="url(#scanGrad)" opacity="0.5">
-    <animate attributeName="x" from="-260" to="1200" dur="6s" repeatCount="indefinite"/>
+  <rect x="-200" y="0" width="200" height="300" fill="url(#scanGrad)" opacity="0.5">
+    <animate attributeName="x" from="-200" to="1200" dur="6s" repeatCount="indefinite"/>
   </rect>
-  <rect x="-260" y="0" width="2" height="300" fill="#67e8f9" opacity="0.8">
-    <animate attributeName="x" from="-260" to="1200" dur="6s" repeatCount="indefinite"/>
+  <rect x="-200" y="0" width="1.5" height="300" fill="#f6d365" opacity="0.7">
+    <animate attributeName="x" from="-200" to="1200" dur="6s" repeatCount="indefinite"/>
   </rect>
 
   <rect width="1200" height="300" fill="url(#vignette)"/>
 
-  <g stroke="#22d3ee" stroke-width="1" stroke-opacity="0.35">
+  <g stroke="#c99b2e" stroke-width="1" stroke-opacity="0.4">
     <line x1="70" y1="258" x2="70" y2="276"/>
     <line x1="90" y1="258" x2="90" y2="270"/>
     <line x1="110" y1="258" x2="110" y2="264"/>
