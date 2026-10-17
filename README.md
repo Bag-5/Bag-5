@@ -19,7 +19,7 @@ twin mapping, compliance analysis, and scam detection for Ghana.
 
 <br>
 
-<img src="assets/stats.svg" alt="4 projects, 3 live demos, TypeScript, Python, 3D WebGL" width="100%">
+<img src="assets/stats.svg" alt="5 projects, 3 live demos, TypeScript, Python, 3D WebGL" width="100%">
 
 ---
 
@@ -27,7 +27,7 @@ twin mapping, compliance analysis, and scam detection for Ghana.
 
 ### CyberSENSE
 
-[![CyberSENSE](https://img.shields.io/github/stars/Bag-5/CyberSENSE?style=flat-square&label=%E2%98%85%20stars&color=22d3ee)](https://github.com/Bag-5/CyberSENSE)
+[![CyberSENSE](https://img.shields.io/github/stars/Bag-5/CyberSENSE?style=flat-square&label=%E2%98%85%20stars&color=d4a72c)](https://github.com/Bag-5/CyberSENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
 A cybersecurity awareness platform built around safe, defensive learning. Combines
@@ -43,8 +43,8 @@ build instincts through guided practice instead of passive reading.
 
 ### tecxelens
 
-[![tecxelens](https://img.shields.io/github/stars/Bag-5/tecxelens?style=flat-square&label=%E2%98%85%20stars&color=22d3ee)](https://github.com/Bag-5/tecxelens)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![tecxelens](https://img.shields.io/github/stars/Bag-5/tecxelens?style=flat-square&label=%E2%98%85%20stars&color=d4a72c)](https://github.com/Bag-5/tecxelens)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 
 A compliance document analyzer. Upload a policy or security document and receive a
 structured compliance assessment with severity-graded findings, regulatory
@@ -64,7 +64,7 @@ clamped 0–100 and never calculated by a model.
 
 ### TECXE-netmap
 
-[![TECXE-netmap](https://img.shields.io/github/stars/Bag-5/TECXE-netmap?style=flat-square&label=%E2%98%85%20stars&color=22d3ee)](https://github.com/Bag-5/TECXE-netmap)
+[![TECXE-netmap](https://img.shields.io/github/stars/Bag-5/TECXE-netmap?style=flat-square&label=%E2%98%85%20stars&color=d4a72c)](https://github.com/Bag-5/TECXE-netmap)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 
 **AI Network Twin.** Scan with Nmap, explore a live 3D graph of your network: hosts,
@@ -81,7 +81,7 @@ paths — with an AI copilot that answers questions about the map.
 
 ### MoMo-Catcher
 
-[![MoMo-Catcher](https://img.shields.io/github/stars/Bag-5/MoMo-Catcher?style=flat-square&label=%E2%98%85%20stars&color=22d3ee)](https://github.com/Bag-5/MoMo-Catcher)
+[![MoMo-Catcher](https://img.shields.io/github/stars/Bag-5/MoMo-Catcher?style=flat-square&label=%E2%98%85%20stars&color=d4a72c)](https://github.com/Bag-5/MoMo-Catcher)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
 Ghana scam SMS detector — spot mobile money fraud before it hurts you. Paste any
@@ -96,6 +96,26 @@ quizzes, and a community reporting dashboard. No accounts. No cookies. No tracki
 **Next.js 16 · TypeScript · Tailwind CSS · OpenRouter (text + vision) · Neon Postgres · Vercel**
 
 [**Source**](https://github.com/Bag-5/MoMo-Catcher) · [**Live demo**](https://momo-catcher.vercel.app)
+
+---
+
+### tecxe-ai-media-downloader
+
+[![tecxe-ai-media-downloader](https://img.shields.io/github/stars/Bag-5/tecxe-ai-media-downloader?style=flat-square&label=%E2%98%85%20stars&color=d4a72c)](https://github.com/Bag-5/tecxe-ai-media-downloader)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+
+Local AI-assisted media downloader. Paste a link or describe what you want; it
+extracts, ranks, normalises filenames, and files everything into a searchable
+library.
+
+Two ways in — drop any supported URL and it detects the platform and downloads, or
+describe the media in plain English and it parses intent, queries YouTube, ranks
+candidates with an LLM, and normalises the filename to `Artist - Title.mp4`. The AI
+does exactly three jobs: intent parsing, ranking, and normalisation.
+
+**Next.js 16 · React 19 · Tailwind CSS v4 · Neon Postgres · OpenRouter · yt-dlp · gallery-dl · ffmpeg**
+
+[**Source**](https://github.com/Bag-5/tecxe-ai-media-downloader)
 
 ---
 
@@ -200,6 +220,12 @@ make live state legible at a glance.
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)&nbsp;
 ![Whisper](https://img.shields.io/badge/OpenAI%20Whisper-10A37F?style=flat-square&logo=openai&logoColor=white)&nbsp;
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=black)
+
+**Media Tooling**
+
+![yt-dlp](https://img.shields.io/badge/yt--dl-2F6E4F?style=flat-square)&nbsp;
+![gallery-dl](https://img.shields.io/badge/gallery--dl-3B3B6D?style=flat-square)&nbsp;
+![ffmpeg](https://img.shields.io/badge/ffmpeg-007808?style=flat-square)
 
 **Data & Infrastructure**
 
