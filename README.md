@@ -30,6 +30,11 @@ twin mapping, compliance analysis, and scam detection for Ghana.
 [![CyberSENSE](https://img.shields.io/github/stars/Bag-5/CyberSENSE?style=flat-square&label=%E2%98%85%20stars&color=d4a72c)](https://github.com/Bag-5/CyberSENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
+<div align="center">
+  <a href="https://github.com/Bag-5/CyberSENSE">
+    <img src="assets/screenshots/cybersense.png" alt="CyberSENSE interface" width="100%">
+  </a>
+</div>
 A cybersecurity awareness platform built around safe, defensive learning. Combines
 an authenticated Threat Academy, an AI Scam Analyzer, the CyberSENSE Assistant,
 interactive games, weekly competition flows, and superadmin reporting so learners
@@ -46,6 +51,11 @@ build instincts through guided practice instead of passive reading.
 [![tecxelens](https://img.shields.io/github/stars/Bag-5/tecxelens?style=flat-square&label=%E2%98%85%20stars&color=d4a72c)](https://github.com/Bag-5/tecxelens)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 
+<div align="center">
+  <a href="https://github.com/Bag-5/tecxelens">
+    <img src="assets/screenshots/tecxelens.png" alt="TECXE Lens interface" width="100%">
+  </a>
+</div>
 A compliance document analyzer. Upload a policy or security document and receive a
 structured compliance assessment with severity-graded findings, regulatory
 references, and CVE enrichment.
@@ -67,6 +77,11 @@ clamped 0–100 and never calculated by a model.
 [![TECXE-netmap](https://img.shields.io/github/stars/Bag-5/TECXE-netmap?style=flat-square&label=%E2%98%85%20stars&color=d4a72c)](https://github.com/Bag-5/TECXE-netmap)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 
+<div align="center">
+  <a href="https://github.com/Bag-5/TECXE-netmap">
+    <img src="assets/screenshots/tecxe-netmap.png" alt="TECXE-netmap 3D network map interface" width="100%">
+  </a>
+</div>
 **AI Network Twin.** Scan with Nmap, explore a live 3D graph of your network: hosts,
 operating systems, vulnerabilities, trust relationships, and animated attack
 paths — with an AI copilot that answers questions about the map.
@@ -84,6 +99,11 @@ paths — with an AI copilot that answers questions about the map.
 [![MoMo-Catcher](https://img.shields.io/github/stars/Bag-5/MoMo-Catcher?style=flat-square&label=%E2%98%85%20stars&color=d4a72c)](https://github.com/Bag-5/MoMo-Catcher)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
+<div align="center">
+  <a href="https://github.com/Bag-5/MoMo-Catcher">
+    <img src="assets/screenshots/momo-catcher.png" alt="MoMo-Catcher interface" width="100%">
+  </a>
+</div>
 Ghana scam SMS detector — spot mobile money fraud before it hurts you. Paste any
 SMS, phone number, or MoMo reference to check if it's a scam.
 
@@ -104,6 +124,11 @@ quizzes, and a community reporting dashboard. No accounts. No cookies. No tracki
 [![tecxe-ai-media-downloader](https://img.shields.io/github/stars/Bag-5/tecxe-ai-media-downloader?style=flat-square&label=%E2%98%85%20stars&color=d4a72c)](https://github.com/Bag-5/tecxe-ai-media-downloader)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
+<div align="center">
+  <a href="https://github.com/Bag-5/tecxe-ai-media-downloader">
+    <img src="assets/screenshots/tecxe-ai-media-downloader.png" alt="TECXE AI media downloader interface" width="100%">
+  </a>
+</div>
 Local AI-assisted media downloader. Paste a link or describe what you want; it
 extracts, ranks, normalises filenames, and files everything into a searchable
 library.
