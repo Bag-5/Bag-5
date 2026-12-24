@@ -19,7 +19,7 @@ twin mapping, compliance analysis, and scam detection for Ghana.
 
 <br>
 
-<img src="assets/stats.svg" alt="5 projects, 3 live demos, TypeScript, Python, 3D WebGL" width="100%">
+<img src="assets/stats.svg" alt="7 projects, 3 live demos, TypeScript, Python, 3D WebGL" width="100%">
 
 ---
 
@@ -141,6 +141,62 @@ does exactly three jobs: intent parsing, ranking, and normalisation.
 **Next.js 16 · React 19 · Tailwind CSS v4 · Neon Postgres · OpenRouter · yt-dlp · gallery-dl · ffmpeg**
 
 [**Source**](https://github.com/Bag-5/tecxe-ai-media-downloader)
+
+---
+
+### Mantra-X
+
+[![Mantra-X](https://img.shields.io/github/stars/Bag-5/Mantra-X?style=flat-square&label=%E2%98%85%20stars&color=d4a72c)](https://github.com/Bag-5/Mantra-X)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+
+<div align="center">
+  <a href="https://github.com/Bag-5/Mantra-X">
+    <img src="assets/screenshots/mantra-x.png" alt="Mantra-X interface" width="100%">
+  </a>
+</div>
+
+Hybrid e-mail phishing detection for SME staff. Paste an e-mail (with its headers)
+and Mantra-X returns a verdict, a 0-100 risk score, the red flags it found, a
+plain-English explanation, and a recommended action.
+
+Three independent layers vote on every message:
+- **Supervised ML baseline** — TF-IDF + Logistic Regression (scikit-learn), trained on 43,277 labelled e-mails
+- **AI analysis** — LLM via OpenRouter explains the verdict and extracts red flags
+- **Threat intelligence** — VirusTotal reputation for links, sender, and reply-to domains
+
+A read-only Gmail mailbox monitor triages new staff mail with the fast local layers
+and sends only suspicious messages through the AI and VirusTotal layers.
+
+**Python · FastAPI · scikit-learn · OpenRouter · VirusTotal · SQLite**
+
+[**Source**](https://github.com/Bag-5/Mantra-X)
+
+---
+
+### TECXE-Defender
+
+[![TECXE-Defender](https://img.shields.io/github/stars/Bag-5/TECXE-Defender?style=flat-square&label=%E2%98%85%20stars&color=d4a72c)](https://github.com/Bag-5/TECXE-Defender)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+
+<div align="center">
+  <a href="https://github.com/Bag-5/TECXE-Defender">
+    <img src="assets/screenshots/tecxe-defender.png" alt="TECXE-Defender operator sign-in interface" width="100%">
+  </a>
+</div>
+
+**AI-Assisted Autonomous Defensive Security Platform — Endpoint Detection & Response
+for Windows.** Detect. Investigate. Respond. Protect.
+
+A modular defensive security platform that monitors Windows endpoints, collects
+security-relevant telemetry, performs deterministic local and central detection, and
+surfaces everything through a centralised operations dashboard. Detection works
+without AI — deterministic rules are authoritative, AI is optional. Offline-first
+endpoints buffer events durably and sync when connectivity returns.
+
+**Python · FastAPI · Next.js 16 · PostgreSQL · Windows Endpoint Agent · SQLite outbox**
+
+[**Source**](https://github.com/Bag-5/TECXE-Defender)
+
 
 ---
 
