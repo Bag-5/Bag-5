@@ -19,7 +19,7 @@ twin mapping, compliance analysis, and scam detection for Ghana.
 
 <br>
 
-<img src="assets/stats.svg" alt="7 projects, 3 live demos, TypeScript, Python, 3D WebGL" width="100%">
+<img src="assets/stats.svg" alt="7 projects, 4 live demos, TypeScript, Python, 3D WebGL" width="100%">
 
 ---
 
@@ -169,7 +169,7 @@ and sends only suspicious messages through the AI and VirusTotal layers.
 
 **Python · FastAPI · scikit-learn · OpenRouter · VirusTotal · SQLite**
 
-[**Source**](https://github.com/Bag-5/Mantra-X)
+[**Source**](https://github.com/Bag-5/Mantra-X) · [**Live demo**](https://mantra-x-download.vercel.app)
 
 ---
 
