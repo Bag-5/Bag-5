@@ -206,8 +206,7 @@ Work in progress, not yet public:
 
 - **HoneybyteAI** — Windows-first personal AI blending chat with agentic automation
 - **ByteBite** — campus food delivery platform, full-stack
-- **TECXE** — local-first offensive security AI agent
-- **FRENSICS** — digital forensics acquisition and recovery agent
+- **TECXE** - local-first offensive security AI agent
 
 ---
 
@@ -338,3 +337,4 @@ Released under the [MIT License](LICENSE).
 **Fred Bagini** · Accra, Ghana
 
 </div>
+
