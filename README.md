@@ -207,7 +207,7 @@ endpoints buffer events durably and sync when connectivity returns.
 
 <div align="center">
   <a href="https://github.com/Bag-5/tecxeify">
-    <img src="assets/screenshots/tecxeify.gif" alt="tecxeify interface" width="100%">
+    <img src="assets/screenshots/tecxeify-static.png" alt="tecxeify interface" width="100%">
   </a>
 </div>
 
