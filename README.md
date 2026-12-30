@@ -19,7 +19,7 @@ twin mapping, compliance analysis, and scam detection for Ghana.
 
 <br>
 
-<img src="assets/stats.svg" alt="7 projects, 4 live demos, TypeScript, Python, 3D WebGL" width="100%">
+<img src="assets/stats.svg" alt="8 projects, 4 live demos, TypeScript, Python, 3D WebGL" width="100%">
 
 ---
 
@@ -197,6 +197,25 @@ endpoints buffer events durably and sync when connectivity returns.
 
 [**Source**](https://github.com/Bag-5/TECXE-Defender)
 
+
+---
+
+### tecxeify
+
+[![tecxeify](https://img.shields.io/github/stars/Bag-5/tecxeify?style=flat-square&label=%E2%98%85%20stars&color=d4a72c)](https://github.com/Bag-5/tecxeify)
+[![PowerShell](https://img.shields.io/badge/PowerShell-512BD4?style=flat-square&logo=powershell&logoColor=white)](https://aka.ms/powershell)
+
+<div align="center">
+  <a href="https://github.com/Bag-5/tecxeify">
+    <img src="assets/screenshots/tecxeify.gif" alt="tecxeify interface" width="100%">
+  </a>
+</div>
+
+Tecxeify is a copy-paste starter pattern for shipping a local web service as an installable Windows program: a Tauri 2 shell, NSSM Windows services, and an Inno Setup installer.
+
+**Rust · Tauri 2 · NSSM · Inno Setup · PowerShell**
+
+[**Source**](https://github.com/Bag-5/tecxeify)
 
 ---
 
